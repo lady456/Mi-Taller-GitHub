@@ -1,0 +1,7 @@
+Elias Lugo y Valentina
+Hoy aprendimos a crear una cuenta y repositorio en Github.com
+ y aprendimos a instalar su aplicación de escritorio,
+  luego se eligio un líder que conllevaria la tutela
+ y compartiria su repositorio a sus compañeros en los cuales clonarian 
+ para editar en visual studio code y subirlo al repositorio del lider al final 
+  
