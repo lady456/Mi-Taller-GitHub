@@ -1,0 +1,3 @@
+leidy,Elias,Valentina
+
+En el GitHub Desktop aprendimos a crear una cuenta y crear un repositorio,
